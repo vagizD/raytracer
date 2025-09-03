@@ -49,4 +49,5 @@ The parser for `.obj` and corresponding `.mtl` files.
 
 ### 3. Rendering.
 
-The recursive ray tracing procedure, alongside finding 
+The recursive ray tracing procedure. Closest objects are found in linear manner, with potential improvement
+to implement BVH trees.

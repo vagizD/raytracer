@@ -1,6 +1,6 @@
 ## Raytracer
 
-The project implements a discrete C++ raytracer from scratch, using only PNG library for 
+The project implements a discrete C++ raytracer from scratch, using only PNG library for saving the image.
 
 ## Usage
 
